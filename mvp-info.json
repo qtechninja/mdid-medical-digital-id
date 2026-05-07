@@ -1,0 +1,19 @@
+{
+  "name": "MDID – Medical Digital ID",
+  "slug": "mdid-medical-digital-id",
+  "created_at": "2026-05-07T05:02:53.528Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://mdid-medical-digital-id-web.onrender.com",
+    "backend_prod": "https://mdid-medical-digital-id-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
